@@ -1,5 +1,7 @@
 ﻿using Semester_Projekt.Data_Access;
 using Semester_Projekt.Models;
+using Swen1_Web_API_Server.Business;
+using Swen1_Web_API_Server.Business.Validator;
 
 namespace Swen1_Web_API_Server.Service
 {
@@ -8,19 +10,19 @@ namespace Swen1_Web_API_Server.Service
         private readonly RatingRepository _ratingRepository;
         private readonly UserRepository _userRepository;
         private readonly PostRepositories _postRepository;
-        public RatingService(RatingRepository ratingRepository, UserRepository userRepository, PostRepositories postRepository)
+
+        private readonly RatingValidator _ratingValidator;
+        public RatingService(RatingRepository ratingRepository, UserRepository userRepository, PostRepositories postRepository, RatingValidator ratingValidator)
         {
             _ratingRepository = ratingRepository;
             _userRepository = userRepository;
             _postRepository = postRepository;
+            _ratingValidator = ratingValidator;
         }
 
         public void CreateRating(Ratings ratings)
         {
-            if (ratings.Rating < 1 || ratings.Rating > 5)
-            {
-                throw new Exception("Die Bewertung muss zwischen 1 und 5 Sternen liegen.");
-            }
+            _ratingValidator.Validate_Rating(ratings);
 
             var user = _userRepository.GetUserByID(ratings.User_Id);
             if (user == null)
@@ -39,15 +41,12 @@ namespace Swen1_Web_API_Server.Service
 
         public void UpdateRating(Ratings ratings)
         {
+            _ratingValidator.Validate_Rating(ratings);
+
             var existingRating = _ratingRepository.GetRatingByID(ratings.Rating_id);
             if (existingRating == null)
             {
                 throw new Exception("Die Bewertung existiert nicht.");
-            }
-
-            if (ratings.Rating < 1 || ratings.Rating > 5)
-            {
-                throw new Exception("Die Bewertung muss zwischen 1 und 5 Sternen liegen.");
             }
 
             _ratingRepository.UpdateRating(ratings);
@@ -72,6 +71,7 @@ namespace Swen1_Web_API_Server.Service
         public void DeleteRating(int rating_id)
         {
             var existingRating = _ratingRepository.GetRatingByID(rating_id);
+
             if (existingRating == null)
             {
                 throw new Exception("Bewertung existiert nicht und kann nicht gelöscht werden.");

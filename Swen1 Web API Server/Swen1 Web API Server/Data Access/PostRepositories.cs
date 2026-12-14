@@ -99,7 +99,7 @@ namespace Semester_Projekt.Data_Access
             command.ExecuteNonQuery();
         }
         
-
+        //error with method
         public void EditPost(Post post) {
             using var connection = new NpgsqlConnection(_connectionString);
             connection.Open();

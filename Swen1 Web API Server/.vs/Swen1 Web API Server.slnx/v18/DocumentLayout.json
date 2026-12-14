@@ -3,56 +3,76 @@
   "WorkspaceRootPath": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\postrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\postrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\ratingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\business\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\business\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\business\\validator\\ratingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\business\\validator\\ratingvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\business\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\business\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\service\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\service\\ratingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\business\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\business\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\rolesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\rolesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\moderator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\moderator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\postrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\postrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\ratingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\mediaentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\mediaentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,10 +81,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\data access\\rolesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|solutionrelative:swen1 web api server\\data access\\rolesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4BB6E614-19A1-E2B7-8F1F-B02ACE5530BE}|Swen1 Web API Server\\Swen1 Web API Server.csproj|c:\\users\\oweny\\onedrive\\dokumente\\github\\swen web api server\\swen1 web api server\\swen1 web api server\\swen1 web api server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -78,115 +94,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "PostRepositories.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\PostRepositories.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\PostRepositories.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\PostRepositories.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\PostRepositories.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Roles.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Roles.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Roles.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Models\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:35:51.052Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RatingRepository.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RatingRepository.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\RatingRepository.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RatingRepository.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\RatingRepository.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAArwGQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:36:09.332Z",
+              "WhenOpened": "2026-11-18T22:15:54.817Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\UserRepository.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\UserRepository.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\UserRepository.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBsAAAA9AAAAAAAAAA==",
+              "Title": "RatingValidator.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\Validator\\RatingValidator.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Business\\Validator\\RatingValidator.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\Validator\\RatingValidator.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Business\\Validator\\RatingValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:36:16.015Z",
+              "WhenOpened": "2026-11-18T21:46:11.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Post.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Post.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Post.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Post.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Models\\Post.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAoAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T13:52:50.352Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Program.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Program.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Program.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:32:44.015Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "PostService.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\PostService.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Service\\PostService.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\PostService.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Service\\PostService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAwAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\PostService.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Business\\PostService.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\PostService.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Business\\PostService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-31T21:06:26.149Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:31:13.401Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\UserController.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\UserController.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\UserService.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Business\\UserService.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\UserService.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Business\\UserService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwD4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T22:24:24.156Z",
+              "WhenOpened": "2026-10-31T18:10:53.903Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
+              "Title": "RatingService.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\RatingService.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Business\\RatingService.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Business\\RatingService.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Business\\RatingService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T21:48:01.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "RatingController.cs",
               "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\RatingController.cs",
               "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\RatingController.cs",
@@ -199,57 +176,156 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PostController.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\PostController.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\PostController.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\PostController.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Controllers\\PostController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Program.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Program.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Program.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T23:35:30.032Z",
+              "WhenOpened": "2026-10-31T17:32:44.015Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\UserRepository.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T17:36:16.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RolesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RolesRepository.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\RolesRepository.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RolesRepository.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\RolesRepository.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T17:36:13.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Rating.cs",
               "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Rating.cs",
               "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Rating.cs",
               "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Rating.cs",
               "RelativeToolTip": "Swen1 Web API Server\\Models\\Rating.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-31T21:55:21.309Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "RatingService.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\RatingService.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Service\\RatingService.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\RatingService.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Service\\RatingService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAkwC8AAAA2AAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T21:48:01.312Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\UserService.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Service\\UserService.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Service\\UserService.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Service\\UserService.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAwwA0AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T18:10:53.903Z"
+              "WhenOpened": "2026-10-31T22:24:24.156Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T23:35:30.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Admin.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T21:22:28.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PostRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\PostRepositories.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\PostRepositories.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\PostRepositories.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\PostRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T17:35:51.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Moderator.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Moderator.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Moderator.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Moderator.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Models\\Moderator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T21:22:17.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RatingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RatingRepository.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\RatingRepository.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RatingRepository.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\RatingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T17:36:09.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MediaEntry.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\MediaEntry.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\MediaEntry.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\MediaEntry.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Models\\MediaEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T21:03:21.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\Post.cs",
+              "RelativeToolTip": "Swen1 Web API Server\\Models\\Post.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-01T13:52:50.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\appsettings.json",
               "RelativeDocumentMoniker": "Swen1 Web API Server\\appsettings.json",
@@ -261,7 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Models\\User.cs",
               "RelativeDocumentMoniker": "Swen1 Web API Server\\Models\\User.cs",
@@ -273,19 +349,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "RolesRepository.cs",
-              "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RolesRepository.cs",
-              "RelativeDocumentMoniker": "Swen1 Web API Server\\Data Access\\RolesRepository.cs",
-              "ToolTip": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Data Access\\RolesRepository.cs",
-              "RelativeToolTip": "Swen1 Web API Server\\Data Access\\RolesRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T17:36:13.79Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 20,
               "Title": "Swen1 Web API Server.csproj",
               "DocumentMoniker": "C:\\Users\\oweny\\OneDrive\\Dokumente\\GitHub\\SWEN Web API Server\\Swen1 Web API Server\\Swen1 Web API Server\\Swen1 Web API Server.csproj",
               "RelativeDocumentMoniker": "Swen1 Web API Server\\Swen1 Web API Server.csproj",

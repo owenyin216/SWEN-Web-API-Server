@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Swen1 Web API Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ab77577c06965d7c9a3fe636ac4ccf23420dd95")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f1e7921cee10477e5ff1adae11a612f6bdfc382f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Swen1 Web API Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Swen1 Web API Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
